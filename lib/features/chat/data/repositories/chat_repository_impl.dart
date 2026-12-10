@@ -11,10 +11,9 @@ import '../datasources/gemini_remote_datasource.dart';
 
 class ChatRepositoryImpl implements ChatRepository {
   ChatRepositoryImpl({
-    required GeminiRemoteDataSource remote,
-    required ChatLocalDataSource local,
-  })  : _remote = remote,
-        _local = local;
+    required this._remote,
+    required this._local,
+  });
 
   final GeminiRemoteDataSource _remote;
   final ChatLocalDataSource _local;
