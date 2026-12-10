@@ -3,7 +3,8 @@
 An installable AI chat assistant built with **Flutter Web**, powered by the **Google Gemini API**.
 One codebase runs on Android, iOS, and desktop, and installs from the browser with no app store.
 
-**Live demo:** _add your link here_
+**Live demo:** https://rajat-ai-chat.netlify.app
+
 ## Screenshots
 | Empty | Chat | Settings |
 |---|---|---|
