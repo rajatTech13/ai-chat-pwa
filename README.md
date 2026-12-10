@@ -4,7 +4,10 @@ An installable AI chat assistant built with **Flutter Web**, powered by the **Go
 One codebase runs on Android, iOS, and desktop, and installs from the browser with no app store.
 
 **Live demo:** _add your link here_
-**Screenshots:** _add 2 screenshots (mobile + desktop)_
+## Screenshots
+| Empty | Chat | Settings |
+|---|---|---|
+| ![Empty](docs/screenshots/01-empty-state.png) | ![Chat](docs/screenshots/02-chat.png) | ![Settings](docs/screenshots/03-settings.png) |
 
 ## Features
 - Chat with conversation context (last 20 messages)
